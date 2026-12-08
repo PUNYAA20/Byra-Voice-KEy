@@ -1,0 +1,304 @@
+[
+ {
+  "label": "enrol human 25 s (chapter A)",
+  "status": 200,
+  "sec": 1.36,
+  "credits": 200,
+  "body": {
+   "request_id": "req_c4546d1b4772772f4d936a62",
+   "operation_id": "op_291e45a6bd1d4b2c8bce63967d9a4b09",
+   "object": "speaker.enrollment",
+   "speaker": {
+    "speaker_id": "smk-9553b98c",
+    "display_name": "smoke test",
+    "samples": 1,
+    "created_at": "2026-11-25T09:52:43.177545Z",
+    "updated_at": "2026-11-25T09:52:43.177545Z"
+   },
+   "quality": {
+    "speech_seconds": 19.26,
+    "duration_seconds": 25.27
+   },
+   "model": {
+    "name": "eidos",
+    "version": "b2adcc85166a"
+   },
+   "credits": {
+    "charged": 200,
+    "balance": 4800
+   },
+   "latency_ms": 273.6,
+   "idempotent_replay": false
+  }
+ },
+ {
+  "label": "verify GENUINE human, other chapter, +deepfake",
+  "status": 200,
+  "sec": 0.91,
+  "credits": 546,
+  "body": {
+   "request_id": "req_2e65456ad1e7f93cdc3254fa",
+   "operation_id": "op_e811f95361ef481f9579429000c0930e",
+   "object": "speaker.verification",
+   "speaker_id": "smk-9553b98c",
+   "result": {
+    "decision": "match",
+    "similarity": 0.879603,
+    "threshold": 0.53,
+    "similarity_semantics": "Higher means the two voices are more alike. Not a percentage.",
+    "duration_seconds": 11.135
+   },
+   "deepfake": {
+    "label": "genuine",
+    "is_synthetic": false,
+    "score": 0.006257,
+    "threshold": 0.62,
+    "score_semantics": "Higher means more likely AI-generated. Decide with the verdict, not the score alone.",
+    "duration_seconds": 11.135,
+    "scored_seconds": 11.135,
+    "segments": [
+     {
+      "start": 0.0,
+      "end": 4.0,
+      "score": 0.004071,
+      "verdict": "real"
+     },
+     {
+      "start": 2.0,
+      "end": 6.0,
+      "score": 0.013087,
+      "verdict": "real"
+     },
+     {
+      "start": 4.0,
+      "end": 8.0,
+      "score": 0.004244,
+      "verdict": "real"
+     },
+     {
+      "start": 6.0,
+      "end": 10.0,
+      "score": 0.002758,
+      "verdict": "real"
+     },
+     {
+      "start": 7.135,
+      "end": 11.135,
+      "score": 0.007127,
+      "verdict": "real"
+     }
+    ],
+    "verdict": "real",
+    "operation_id": "op_839c262e46084e22a30e8e8bc81d2cf8",
+    "credits_charged": 23,
+    "model": {
+     "name": "aletheia",
+     "version": "2026.10"
+    }
+   },
+   "model": {
+    "name": "eidos",
+    "version": "b2adcc85166a"
+   },
+   "credits": {
+    "charged": 523,
+    "balance": 4277
+   },
+   "latency_ms": 242.8,
+   "idempotent_replay": false
+  }
+ },
+ {
+  "label": "live stream phone genuine",
+  "sec": 32.1,
+  "messages": [
+   {
+    "type": "ready",
+    "stream_id": "str_b3c4dd2af19140ef8631c8e99702c53c",
+    "checks": [
+     "deepfake",
+     "verify"
+    ],
+    "reference": "smoke-smk-9553b98c",
+    "request_id": "req_b9f91c623801e4f5ba362e68"
+   },
+   {
+    "type": "deepfake",
+    "stream_id": "str_b3c4dd2af19140ef8631c8e99702c53c",
+    "reference": "smoke-smk-9553b98c",
+    "sequence": 1,
+    "final": false,
+    "early": true,
+    "seconds": 5.9,
+    "speech_seconds": 4.5,
+    "window_seconds": 4.5,
+    "verdict": "real",
+    "score": 0.003915,
+    "_t_wall": 7.23,
+    "_audio_sent_s": 6.0
+   },
+   {
+    "type": "deepfake",
+    "stream_id": "str_b3c4dd2af19140ef8631c8e99702c53c",
+    "reference": "smoke-smk-9553b98c",
+    "sequence": 2,
+    "final": false,
+    "early": false,
+    "seconds": 12.5,
+    "speech_seconds": 10.176,
+    "window_seconds": 10.176,
+    "verdict": "real",
+    "score": 0.007987,
+    "_t_wall": 14.64,
+    "_audio_sent_s": 12.6
+   },
+   {
+    "type": "verification",
+    "final": true,
+    "stream_id": "str_b3c4dd2af19140ef8631c8e99702c53c",
+    "reference": "smoke-smk-9553b98c",
+    "operation_id": "op_5f93e752c19d4dd18833e409d8c45932",
+    "object": "speaker.verification",
+    "speaker_id": "smk-9553b98c",
+    "result": {
+     "decision": "match",
+     "similarity": 0.657496,
+     "threshold": 0.53,
+     "similarity_semantics": "Higher means the two voices are more alike. Not a percentage.",
+     "duration_seconds": 10.176
+    },
+    "deepfake": null,
+    "model": {
+     "name": "eidos",
+     "version": "b2adcc85166a"
+    },
+    "credits": {
+     "charged": 500,
+     "balance": 3657
+    },
+    "latency_ms": 300.3,
+    "early": true,
+    "_t_wall": 14.88,
+    "_audio_sent_s": 12.8
+   },
+   {
+    "type": "completed",
+    "stream_id": "str_b3c4dd2af19140ef8631c8e99702c53c",
+    "reference": "smoke-smk-9553b98c",
+    "status": "completed",
+    "checks": [
+     "deepfake",
+     "verify"
+    ],
+    "seconds": 19.78,
+    "speech_seconds": 17.024,
+    "ended_by": "client_stop",
+    "results": {
+     "verification": {
+      "operation_id": "op_5f93e752c19d4dd18833e409d8c45932",
+      "object": "speaker.verification",
+      "speaker_id": "smk-9553b98c",
+      "result": {
+       "decision": "match",
+       "similarity": 0.657496,
+       "threshold": 0.53,
+       "similarity_semantics": "Higher means the two voices are more alike. Not a percentage.",
+       "duration_seconds": 10.176
+      },
+      "deepfake": null,
+      "model": {
+       "name": "eidos",
+       "version": "b2adcc85166a"
+      },
+      "credits": {
+       "charged": 500,
+       "balance": 3657
+      },
+      "latency_ms": 300.3,
+      "early": true
+     },
+     "deepfake": {
+      "object": "deepfake.detection",
+      "operation_id": "op_09819e09fdf844608c015fd9c297e899",
+      "final": true,
+      "result": {
+       "label": "genuine",
+       "is_synthetic": false,
+       "score": 0.014014,
+       "threshold": 0.62,
+       "score_semantics": "Higher means more likely AI-generated. Decide with the verdict, not the score alone.",
+       "duration_seconds": 17.024,
+       "scored_seconds": 17.024,
+       "segments": [
+        {
+         "start": 0.192,
+         "end": 5.216,
+         "score": 0.004462,
+         "verdict": "real"
+        },
+        {
+         "start": 2.192,
+         "end": 7.216,
+         "score": 0.004941,
+         "verdict": "real"
+        },
+        {
+         "start": 5.216,
+         "end": 10.112,
+         "score": 0.002226,
+         "verdict": "real"
+        },
+        {
+         "start": 7.216,
+         "end": 12.112,
+         "score": 0.019948,
+         "verdict": "real"
+        },
+        {
+         "start": 10.112,
+         "end": 14.112,
+         "score": 0.027745,
+         "verdict": "real"
+        },
+        {
+         "start": 12.112,
+         "end": 16.112,
+         "score": 0.035369,
+         "verdict": "real"
+        },
+        {
+         "start": 14.112,
+         "end": 18.112,
+         "score": 0.01153,
+         "verdict": "real"
+        },
+        {
+         "start": 15.136,
+         "end": 19.136,
+         "score": 0.005892,
+         "verdict": "real"
+        }
+       ],
+       "verdict": "real"
+      },
+      "updates": 2,
+      "early": {
+       "verdict": "real",
+       "score": 0.003915,
+       "speech_seconds": 4.5,
+       "seconds": 5.9
+      },
+      "credits": {
+       "charged": 35
+      }
+     }
+    },
+    "credits": {
+     "charged": 535
+    },
+    "_t_wall": 31.54,
+    "_audio_sent_s": 19.8
+   }
+  ]
+ }
+]

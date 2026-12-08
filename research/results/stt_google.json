@@ -1,0 +1,1140 @@
+{
+ "engine": "google",
+ "model": null,
+ "rows": [
+  {
+   "file": "digits_en_neerja_0.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    5,
+    2,
+    6,
+    0,
+    1
+   ],
+   "heard": [
+    5,
+    2,
+    6,
+    0,
+    1
+   ],
+   "text": "my name is Lakshmi 52601",
+   "sec": 1.95,
+   "err": null
+  },
+  {
+   "file": "digits_en_neerja_0.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": false,
+   "expected": [
+    5,
+    2,
+    6,
+    0,
+    1
+   ],
+   "heard": [
+    5,
+    2,
+    6,
+    0,
+    0,
+    1
+   ],
+   "text": "my name is Lakshmi 526001",
+   "sec": 1.72,
+   "err": null
+  },
+  {
+   "file": "digits_en_neerja_1.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    8,
+    1,
+    5,
+    9,
+    0
+   ],
+   "heard": [
+    8,
+    1,
+    5,
+    9,
+    0
+   ],
+   "text": "my name is Lakshmi 81590",
+   "sec": 1.69,
+   "err": null
+  },
+  {
+   "file": "digits_en_neerja_1.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    8,
+    1,
+    5,
+    9,
+    0
+   ],
+   "heard": [
+    8,
+    1,
+    5,
+    9,
+    0
+   ],
+   "text": "my name is Lakshmi 81590",
+   "sec": 1.36,
+   "err": null
+  },
+  {
+   "file": "digits_en_neerja_2.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    8,
+    3,
+    0,
+    1,
+    6
+   ],
+   "heard": [
+    8,
+    3,
+    0,
+    1,
+    6
+   ],
+   "text": "my name is Lakshmi 83016",
+   "sec": 1.6,
+   "err": null
+  },
+  {
+   "file": "digits_en_neerja_2.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    8,
+    3,
+    0,
+    1,
+    6
+   ],
+   "heard": [
+    8,
+    3,
+    0,
+    1,
+    6
+   ],
+   "text": "my name is Lakshmi 83016",
+   "sec": 1.22,
+   "err": null
+  },
+  {
+   "file": "digits_en_neerja_3.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    6,
+    1,
+    3,
+    1,
+    8
+   ],
+   "heard": [
+    6,
+    1,
+    3,
+    1,
+    8
+   ],
+   "text": "my name is Lakshmi 61318",
+   "sec": 1.34,
+   "err": null
+  },
+  {
+   "file": "digits_en_neerja_3.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    6,
+    1,
+    3,
+    1,
+    8
+   ],
+   "heard": [
+    6,
+    1,
+    3,
+    1,
+    8
+   ],
+   "text": "my name is Lakshmi 61318",
+   "sec": 1.25,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_0.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    6,
+    0,
+    9,
+    1,
+    3
+   ],
+   "heard": [
+    6,
+    0,
+    9,
+    1,
+    3
+   ],
+   "text": "my name is Lakshmi 60913",
+   "sec": 1.71,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_0.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    6,
+    0,
+    9,
+    1,
+    3
+   ],
+   "heard": [
+    6,
+    0,
+    9,
+    1,
+    3
+   ],
+   "text": "my name is Lakshmi 60913",
+   "sec": 1.29,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_1.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    9,
+    0,
+    9,
+    9,
+    6
+   ],
+   "heard": [
+    9,
+    0,
+    9,
+    9,
+    6
+   ],
+   "text": "my name is Lakshmi 90996",
+   "sec": 1.36,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_1.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    9,
+    0,
+    9,
+    9,
+    6
+   ],
+   "heard": [
+    9,
+    0,
+    9,
+    9,
+    6
+   ],
+   "text": "my name is Lakshmi 90996",
+   "sec": 1.35,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_2.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    0,
+    3,
+    0,
+    8,
+    2
+   ],
+   "heard": [
+    0,
+    3,
+    0,
+    8,
+    2
+   ],
+   "text": "my name is Lakshmi 03082",
+   "sec": 1.3,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_2.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    0,
+    3,
+    0,
+    8,
+    2
+   ],
+   "heard": [
+    0,
+    3,
+    0,
+    8,
+    2
+   ],
+   "text": "my name is Lakshmi 03082",
+   "sec": 1.5,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_3.wav",
+   "lang": "en",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    4,
+    6,
+    2,
+    8,
+    1
+   ],
+   "heard": [
+    4,
+    6,
+    2,
+    8,
+    1
+   ],
+   "text": "my name is Lakshmi 46281",
+   "sec": 1.5,
+   "err": null
+  },
+  {
+   "file": "digits_en_prabhat_3.wav",
+   "lang": "en",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    4,
+    6,
+    2,
+    8,
+    1
+   ],
+   "heard": [
+    4,
+    6,
+    2,
+    8,
+    1
+   ],
+   "text": "my name is Lakshmi 46281",
+   "sec": 1.18,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_0.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    9,
+    4,
+    8,
+    2,
+    1
+   ],
+   "heard": [
+    9,
+    4,
+    8,
+    2,
+    1
+   ],
+   "text": "मेरा नाम लक्ष्मी है 94821",
+   "sec": 1.98,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_0.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    9,
+    4,
+    8,
+    2,
+    1
+   ],
+   "heard": [
+    9,
+    4,
+    8,
+    2,
+    1
+   ],
+   "text": "मेरा नाम लक्ष्मी है 94821",
+   "sec": 1.41,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_1.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": false,
+   "expected": [
+    9,
+    9,
+    3,
+    5,
+    1
+   ],
+   "heard": [
+    9,
+    3,
+    5,
+    1
+   ],
+   "text": "मेरा नाम लक्ष्मी है जो 9351",
+   "sec": 1.48,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_1.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": false,
+   "expected": [
+    9,
+    9,
+    3,
+    5,
+    1
+   ],
+   "heard": [
+    3,
+    5,
+    1
+   ],
+   "text": "मेरा नाम लक्ष्मी है 351",
+   "sec": 1.73,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_2.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    8,
+    1,
+    9,
+    0,
+    9
+   ],
+   "heard": [
+    8,
+    1,
+    9,
+    0,
+    9
+   ],
+   "text": "मेरा नाम लक्ष्मी है 81909",
+   "sec": 1.61,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_2.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    8,
+    1,
+    9,
+    0,
+    9
+   ],
+   "heard": [
+    8,
+    1,
+    9,
+    0,
+    9
+   ],
+   "text": "मेरा नाम लक्ष्मी है 81909",
+   "sec": 1.39,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_3.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    3,
+    7,
+    8,
+    6,
+    5
+   ],
+   "heard": [
+    3,
+    7,
+    8,
+    6,
+    5
+   ],
+   "text": "मेरा नाम लक्ष्मी है 37865",
+   "sec": 1.76,
+   "err": null
+  },
+  {
+   "file": "digits_hi_swara_3.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    3,
+    7,
+    8,
+    6,
+    5
+   ],
+   "heard": [
+    3,
+    7,
+    8,
+    6,
+    5
+   ],
+   "text": "मेरा नाम लक्ष्मी है 37865",
+   "sec": 1.53,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_0.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    7,
+    9,
+    7,
+    5,
+    4
+   ],
+   "heard": [
+    7,
+    9,
+    7,
+    5,
+    4
+   ],
+   "text": "मेरा नाम लक्ष्मी है 79754",
+   "sec": 1.45,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_0.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    7,
+    9,
+    7,
+    5,
+    4
+   ],
+   "heard": [
+    7,
+    9,
+    7,
+    5,
+    4
+   ],
+   "text": "मेरा नाम लक्ष्मी है 79754",
+   "sec": 1.27,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_1.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    3,
+    2,
+    3,
+    1,
+    9
+   ],
+   "heard": [
+    3,
+    2,
+    3,
+    1,
+    9
+   ],
+   "text": "मेरा नाम लक्ष्मी है 32319",
+   "sec": 1.14,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_1.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    3,
+    2,
+    3,
+    1,
+    9
+   ],
+   "heard": [
+    3,
+    2,
+    3,
+    1,
+    9
+   ],
+   "text": "मेरा नाम लक्ष्मी है 32319",
+   "sec": 1.21,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_2.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    4,
+    8,
+    7,
+    5,
+    7
+   ],
+   "heard": [
+    4,
+    8,
+    7,
+    5,
+    7
+   ],
+   "text": "मेरा नाम लक्ष्मी है 48757",
+   "sec": 1.14,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_2.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    4,
+    8,
+    7,
+    5,
+    7
+   ],
+   "heard": [
+    4,
+    8,
+    7,
+    5,
+    7
+   ],
+   "text": "मेरा नाम लक्ष्मी है 48757",
+   "sec": 1.09,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_3.wav",
+   "lang": "hi",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    4,
+    9,
+    1,
+    1,
+    8
+   ],
+   "heard": [
+    4,
+    9,
+    1,
+    1,
+    8
+   ],
+   "text": "मेरा नाम लक्ष्मी है 49118",
+   "sec": 1.39,
+   "err": null
+  },
+  {
+   "file": "digits_hi_madhur_3.wav",
+   "lang": "hi",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    4,
+    9,
+    1,
+    1,
+    8
+   ],
+   "heard": [
+    4,
+    9,
+    1,
+    1,
+    8
+   ],
+   "text": "मेरा नाम लक्ष्मी है 49118",
+   "sec": 1.46,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_0.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    6,
+    2,
+    5,
+    2,
+    7
+   ],
+   "heard": [
+    6,
+    2,
+    5,
+    2,
+    7
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ 6 2 5 2 7",
+   "sec": 1.15,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_0.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    6,
+    2,
+    5,
+    2,
+    7
+   ],
+   "heard": [
+    6,
+    2,
+    5,
+    2,
+    7
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಆರು ಎರಡು ಐದು ಎರಡು ಏಳು",
+   "sec": 1.26,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_1.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    6,
+    0,
+    1,
+    8,
+    9
+   ],
+   "heard": [
+    6,
+    0,
+    1,
+    8,
+    9
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ 6 0 1 8 9",
+   "sec": 1.04,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_1.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    6,
+    0,
+    1,
+    8,
+    9
+   ],
+   "heard": [
+    6,
+    0,
+    1,
+    8,
+    9
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ 6 0 1 8 9",
+   "sec": 0.95,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_2.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    5,
+    5,
+    5,
+    9,
+    7
+   ],
+   "heard": [
+    5,
+    5,
+    5,
+    9,
+    7
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಐದು ಐದು ಐದು ಒಂಬತ್ತು ಏಳು",
+   "sec": 1.14,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_2.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    5,
+    5,
+    5,
+    9,
+    7
+   ],
+   "heard": [
+    5,
+    5,
+    5,
+    9,
+    7
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಐದು ಐದು ಐದು ಒಂಬತ್ತು ಏಳು",
+   "sec": 0.9,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_3.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    9,
+    7,
+    1,
+    1,
+    4
+   ],
+   "heard": [
+    9,
+    7,
+    1,
+    1,
+    4
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಒಂಬತ್ತು ಏಳು ಒಂದು ಒಂದು ನಾಲ್ಕು",
+   "sec": 1.16,
+   "err": null
+  },
+  {
+   "file": "digits_kn_sapna_3.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    9,
+    7,
+    1,
+    1,
+    4
+   ],
+   "heard": [
+    9,
+    7,
+    1,
+    1,
+    4
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಒಂಬತ್ತು ಏಳು ಒಂದು ಒಂದು ನಾಲ್ಕು",
+   "sec": 1.08,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_0.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": false,
+   "expected": [
+    7,
+    1,
+    0,
+    4,
+    9
+   ],
+   "heard": [
+    1,
+    0,
+    4,
+    9
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಹೇಳು ಒಂದು ಸೊನ್ನೆ 49",
+   "sec": 1.0,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_0.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    7,
+    1,
+    0,
+    4,
+    9
+   ],
+   "heard": [
+    7,
+    1,
+    0,
+    4,
+    9
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಏಳು ಒಂದು ಸೊನ್ನೆ 49",
+   "sec": 0.95,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_1.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    7,
+    4,
+    6,
+    5,
+    0
+   ],
+   "heard": [
+    7,
+    4,
+    6,
+    5,
+    0
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಏಳು ನಾಲ್ಕು ಆರು ಐದು ಸೊನ್ನೆ",
+   "sec": 0.85,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_1.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    7,
+    4,
+    6,
+    5,
+    0
+   ],
+   "heard": [
+    7,
+    4,
+    6,
+    5,
+    0
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಏಳು ನಾಲ್ಕು ಆರು ಐದು ಸೊನ್ನೆ",
+   "sec": 0.93,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_2.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    7,
+    5,
+    2,
+    9,
+    1
+   ],
+   "heard": [
+    7,
+    5,
+    2,
+    9,
+    1
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಏಳು ಐದು ಎರಡು 91",
+   "sec": 1.25,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_2.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": false,
+   "expected": [
+    7,
+    5,
+    2,
+    9,
+    1
+   ],
+   "heard": [
+    7,
+    5,
+    5,
+    2,
+    9,
+    1
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಏಳು ಐದು ಐದು ಎರಡು 91",
+   "sec": 1.01,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_3.wav",
+   "lang": "kn",
+   "cond": "clean16k",
+   "ok": true,
+   "expected": [
+    7,
+    0,
+    3,
+    4,
+    2
+   ],
+   "heard": [
+    7,
+    0,
+    3,
+    4,
+    2
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಏಳು ಸೊನ್ನೆ ಮೂರು ನಾಲ್ಕು ಎರಡು",
+   "sec": 0.77,
+   "err": null
+  },
+  {
+   "file": "digits_kn_gagan_3.wav",
+   "lang": "kn",
+   "cond": "phone8k",
+   "ok": true,
+   "expected": [
+    7,
+    0,
+    3,
+    4,
+    2
+   ],
+   "heard": [
+    7,
+    0,
+    3,
+    4,
+    2
+   ],
+   "text": "ನನ್ನ ಹೆಸರು ಲಕ್ಷ್ಮಿ ಏಳು ಸೊನ್ನೆ ಮೂರು ನಾಲ್ಕು ಎರಡು",
+   "sec": 0.72,
+   "err": null
+  }
+ ],
+ "summary": {
+  "en/clean16k": {
+   "n": 8,
+   "ok": 8,
+   "sec": 12.45
+  },
+  "en/phone8k": {
+   "n": 8,
+   "ok": 7,
+   "sec": 10.87
+  },
+  "hi/clean16k": {
+   "n": 8,
+   "ok": 7,
+   "sec": 11.950000000000001
+  },
+  "hi/phone8k": {
+   "n": 8,
+   "ok": 7,
+   "sec": 11.09
+  },
+  "kn/clean16k": {
+   "n": 8,
+   "ok": 7,
+   "sec": 8.36
+  },
+  "kn/phone8k": {
+   "n": 8,
+   "ok": 7,
+   "sec": 7.799999999999999
+  }
+ }
+}

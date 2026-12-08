@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BYRA VoiceKey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="demoBanner" class="demo-banner hidden">
+  DEMO MODE: no DetectifAI API key set. Results are simulated and are not real Eidos output.
+</div>
+
+<header class="topbar">
+  <div class="brand" data-go="home"><span class="logo">B</span> BYRA <b>VoiceKey</b></div>
+  <nav>
+    <button data-go="enrol" data-i18n="nav.enrol">Enrol</button>
+    <button data-go="verify" data-i18n="nav.verify">Verify</button>
+    <button data-go="admin" data-i18n="nav.admin">Admin</button>
+  </nav>
+  <div class="langsw" role="group" aria-label="Interface language"><button data-ui="en" lang="en">EN</button><button data-ui="kn" lang="kn">ಕನ್ನಡ</button><button data-ui="hi" lang="hi">हिंदी</button></div>
+</header>
+
+<main>
+<!-- ============================== HOME ============================== -->
+<section id="home" class="view active">
+  <div class="hero">
+    <div class="hero-text">
+      <h1><span class="h1a" data-i18n="hero.t1">Your voice. Your identity.</span><br><span data-i18n="hero.t2">No fingerprint needed.</span></h1>
+      <p class="lead" data-i18n="hero.lead">Many elderly people and manual workers cannot get their fingerprints read, so they struggle to
+        collect a pension or confirm a payment. BYRA VoiceKey lets them confirm who they are by speaking in their own language.
+        If the voice check doesn’t work, a staff member or an OTP is the backup.</p>
+      <div class="chips">
+        <span class="chip">ಕನ್ನಡ · हिंदी · English</span>
+        <span class="chip" data-i18n="chip.explain">Explains every decision</span>
+        <span class="chip" data-i18n="chip.noaudio">No raw audio kept</span>
+      </div>
+      <div class="hero-cta">
+        <button class="primary" data-go="verify" data-i18n="cta.verify">Verify with your voice</button>
+        <button class="secondary" data-go="enrol" data-i18n="cta.enrol">Enrol someone</button>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="orb">
+        <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="orb-code">7 · 5 · 2 · 9 · 1</div>
+        <div class="orb-tag"><span class="dotp"></span> <span data-i18n="orb.match">Voice matched</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>3</b><span data-i18n="stat.lang">languages: Kannada, Hindi, English</span></div>
+    <div class="stat"><b data-i18n="stat.checks.b">3 checks</b><span data-i18n="stat.checks">on every attempt: voice, AI voice, today’s code</span></div>
+    <div class="stat"><b data-i18n="stat.code.b">2 min</b><span data-i18n="stat.code">to use each spoken code, and only once</span></div>
+    <div class="stat"><b>0</b><span data-i18n="stat.audio">voice recordings kept by this app</span></div>
+  </div>
+  <div class="cards">
+    <button class="card" data-go="enrol" data-n="01"><span class="num">1</span><h3 data-i18n="card1.t">Enrol at a service centre</h3>
+      <p data-i18n="card1.p">Staff record a short reading after the person gives consent. Eidos stores a voiceprint; we keep no audio.</p></button>
+    <button class="card" data-go="verify" data-n="02"><span class="num">2</span><h3 data-i18n="card2.t">Verify with your voice</h3>
+      <p data-i18n="card2.p">Say your name and a one-time code, in your own language. Eidos checks the voice,
+        Aletheia checks for an AI-generated voice, and our server checks that you said today’s code.</p></button>
+    <button class="card" data-go="admin" data-n="03"><span class="num">3</span><h3 data-i18n="card3.t">Staff dashboard</h3>
+      <p data-i18n="card3.p">Review flagged attempts, help people who couldn’t verify by voice, and compare results across languages.</p></button>
+  </div>
+  <p class="principle" data-i18n="principle">If the voice check fails, we offer another way to verify. Nobody is refused a service because of a voice result alone.</p>
+</section>
+
+<!-- ============================== ENROL ============================== -->
+<section id="enrol" class="view">
+  <h2 data-i18n="en.h2">Enrol a person</h2>
+  <p class="sub" data-i18n="en.sub">Done once, at a bank or service centre, with a staff member helping.</p>
+  <div class="grid2">
+    <div class="panel">
+      <label><span data-i18n="en.id">Beneficiary / account ID</span>
+        <input id="enId" placeholder="e.g. PEN-560001-0042" autocomplete="off"></label>
+      <label><span data-i18n="en.name">Name (shown to staff)</span>
+        <input id="enName" placeholder="e.g. Lakshmamma"></label>
+      <label><span data-i18n="en.lang">Preferred language</span>
+        <select id="enLang"></select></label>
+      <label class="consent"><input type="checkbox" id="enConsent">
+        <span data-i18n="en.consent">The person agrees to have their voice recorded so it can be used to confirm their identity.
+        They can ask for it to be deleted at any time. This app does not keep raw audio.</span></label>
+    </div>
+    <div class="panel">
+      <p class="label" data-i18n="en.read">Ask them to read this aloud (about 20 seconds):</p>
+      <blockquote id="enPassage" class="passage"></blockquote>
+      <button type="button" class="speak" id="enNewText" data-i18n="en.newtext">↻ Show a different text</button>
+      <div class="recorder" id="enRec">
+        <button class="rec-btn" id="enRecBtn"><span class="dot"></span> <span class="t" data-i18n="rec.start">Start recording</span></button>
+        <div class="meter"><div class="meter-fill"></div></div>
+        <div class="timer">0s <small>/ need 20s</small></div>
+      </div>
+      <div id="enQa"></div>
+      <div id="enOut" class="out"></div>
+      <div class="samples" id="enSamples"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== VERIFY ============================== -->
+<section id="verify" class="view">
+  <h2 data-i18n="card2.t">Verify with your voice</h2>
+  <div class="grid2">
+    <div class="panel">
+      <p class="label" data-i18n="v.what">What do you want to do?</p>
+      <div class="purpose">
+        <label class="opt"><input type="radio" name="purpose" value="pension" checked>
+          <span><b data-i18n="v.pension">Monthly pension</b><br><small data-i18n="v.pension.s">Confirm that you are alive and that it is you, so your pension continues</small></span></label>
+        <label class="opt"><input type="radio" name="purpose" value="transfer">
+          <span><b data-i18n="v.transfer">Bank transfer</b><br><small data-i18n="v.transfer.s">Confirm a payment from your account</small></span></label>
+      </div>
+      <label id="amtWrap" class="hidden"><span data-i18n="v.amount">Amount (₹)</span>
+        <input id="vAmount" type="number" min="0" value="50000">
+        <small id="hvNote" class="muted"></small></label>
+      <input type="radio" name="channel" value="app" checked hidden>
+      <label><span data-i18n="v.id">Your ID</span>
+        <input id="vId" placeholder="Same ID used at enrolment" autocomplete="off"></label>
+      <label><span data-i18n="v.lang">Language</span>
+        <select id="vLang"></select></label>
+      <label class="check"><input type="checkbox" id="vDeepfake" checked> <span><span data-i18n="v.df">Also check for an AI-generated voice</span>
+        <small class="muted" data-i18n="v.df.s">(always on for high-value transfers)</small></span></label>
+      <div id="mockWrap" class="mock hidden">
+        <label>Demo mode: choose the simulated Eidos result
+          <select id="vMock">
+            <option value="match">Same speaker (match)</option>
+            <option value="no_match">Different speaker (no match)</option>
+            <option value="deepfake">AI-cloned voice (deepfake)</option>
+            <option value="insufficient_speech">Noisy / too little speech</option>
+          </select></label>
+      </div>
+      <button class="primary big" id="vGetCode" data-i18n="v.get">Get my code</button>
+    </div>
+
+    <div class="panel" id="vStep2">
+      <div id="vChallenge" class="challenge empty">
+        <p class="muted" data-i18n-html="v.hint">Press <b>Get my code</b>. After a quick picture check, your code appears and you have 6 seconds to say it.</p>
+      </div>
+      <div class="recorder hidden" id="vRec">
+        <button class="rec-btn" id="vRecBtn"><span class="dot"></span> <span class="t" data-i18n="rec.speak">Start speaking</span></button>
+        <div class="meter"><div class="meter-fill"></div></div>
+        <div class="timer">0s <small>/ need 5s</small></div>
+      </div>
+      <div id="vQa" class="hidden"></div>
+      <p id="vHeard" class="heard hidden"></p>
+      <ol id="vCall" class="calllog hidden"></ol>
+      <label id="vStaffWrap" class="check hidden"><input type="checkbox" id="vStaff">
+        <span>Staff only, at a service centre: I heard the person say the correct code
+        <small class="muted">(used only if the automatic speech check is unavailable)</small></span></label>
+    </div>
+  </div>
+
+  <div id="vResult" class="result hidden"></div>
+</section>
+
+<!-- ============================== ADMIN ============================== -->
+<section id="admin" class="view">
+  <h2 data-i18n="card3.t">Staff dashboard</h2>
+  <div class="panel certpanel"><h3>Check a certificate</h3>
+    <p class="small muted">For the pension office or bank: enter the certificate ID and the verification code from a proof-of-life certificate.</p>
+    <div class="certrow"><input id="certId" placeholder="BYRA-000123" autocomplete="off"><input id="certCode" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX" autocomplete="off">
+      <button class="primary" type="button" id="certCheck">Check</button></div>
+    <div id="certOut"></div></div>
+  <div class="pinrow" id="pinRow">
+    <input id="pin" type="password" placeholder="Admin PIN" inputmode="numeric">
+    <button class="primary" id="pinBtn">Open</button>
+  </div>
+  <div id="adminBody" class="hidden">
+    <p class="muted small" id="adminNote"></p>
+    <div class="tiles" id="tiles"></div>
+    <div class="panel fraud">
+      <div class="fraud-h"><h3>Fraud &amp; risk signals</h3><span class="live-dot">Live · refreshes every 5 s</span></div>
+      <div id="alerts"></div>
+      <div class="grid2 fraud-grid">
+        <div><p class="label">Outcomes over time</p><div id="timeline"></div></div>
+        <div><p class="label">IDs to watch</p><div id="riskTable"></div>
+          <p class="small muted">Risk score = 3 per AI-voice flag + 2 per possible replay + 1 per voice mismatch. A ranking for staff, not a verdict.</p></div>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="panel"><h3>Outcomes</h3><div id="outcomeBars"></div></div>
+      <div class="panel"><h3>By language <small class="muted">(fairness check)</small></h3>
+        <div id="langTable"></div>
+        <p class="small muted">These are counts from this demo’s own attempts, not measured accuracy. A real rollout would
+          measure false accept and false reject rates for each language, age group and phone type.</p></div>
+    </div>
+    <div class="panel"><h3>Spoken-code check by language <small class="muted">(fairness check)</small></h3>
+      <div id="speechTable"></div>
+      <p class="small muted">“Passed tolerant” means one digit was misheard or slipped, which we allow. If one language shows many
+        more “failed” results than the others, the speech model is weaker there, and its speakers are sent to fallbacks more often.</p></div>
+    <div class="panel"><h3>Needs a staff member</h3><div id="queue"></div></div>
+    <div class="panel"><h3>Recent attempts</h3><div id="attempts"></div></div>
+    <div class="panel"><div class="fraud-h"><h3>Enrolled people &amp; voiceprint updates</h3>
+        <div class="actions"><button class="secondary rowbtn" type="button" data-export="voice-updates">⬇ Voice-update record (CSV)</button>
+          <button class="secondary rowbtn" type="button" data-export="attempts">⬇ Attempt log (CSV)</button></div></div>
+      <p class="small muted">Policy: a person may update their own voiceprint once every 2 years, right after a voice PASS.
+        Earlier updates need a staff member (in person, or “Allow early update” here). Every change is recorded below; no audio is kept.</p>
+      <div id="users"></div></div>
+  </div>
+</section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

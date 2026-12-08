@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><title>wav capture probe</title>
+<script>
+// Capture mic -> 16 kHz mono PCM WAV in the browser (no MediaRecorder/webm, no server ffmpeg needed).
+const q = new URLSearchParams(location.search);
+function encodeWav(f32, sr) {
+  const b = new ArrayBuffer(44 + f32.length * 2), v = new DataView(b);
+  const w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  w(0, "RIFF"); v.setUint32(4, 36 + f32.length * 2, true); w(8, "WAVE"); w(12, "fmt ");
+  v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, sr, true);
+  v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, f32.length * 2, true);
+  for (let i = 0; i < f32.length; i++) v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, f32[i])) * 0x7fff, true);
+  return new Blob([b], { type: "audio/wav" });
+}
+(async () => {
+  const t0 = performance.now();
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+  const ctx = new AudioContext({ sampleRate: 16000 });          // browser resamples for us
+  const src = ctx.createMediaStreamSource(stream);
+  const proc = ctx.createScriptProcessor(4096, 1, 1), chunks = [];
+  proc.onaudioprocess = e => chunks.push(new Float32Array(e.inputBuffer.getChannelData(0)));
+  src.connect(proc); proc.connect(ctx.destination);
+  await new Promise(r => setTimeout(r, +(q.get("sec") || 11) * 1000));
+  proc.disconnect(); stream.getTracks().forEach(t => t.stop());
+  const n = chunks.reduce((a, c) => a + c.length, 0), all = new Float32Array(n);
+  let o = 0; for (const c of chunks) { all.set(c, o); o += c.length; }
+  const blob = encodeWav(all, ctx.sampleRate);
+  const fd = new FormData(); fd.append("file", blob, "rec.wav"); fd.append("lang", q.get("lang")); fd.append("sr", ctx.sampleRate);
+  fd.append("capture_ms", Math.round(performance.now() - t0));
+  await fetch("/upload", { method: "POST", body: fd });
+  document.title = "done";
+})().catch(e => fetch("/upload", { method: "POST", body: "ERR " + e }));
+</script>

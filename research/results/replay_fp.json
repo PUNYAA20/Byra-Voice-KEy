@@ -1,0 +1,422 @@
+[
+ {
+  "kind": "fresh_same_voice",
+  "attack": false,
+  "score": 0.089,
+  "best": "digits_hi_swara_0.wav",
+  "ms": 50
+ },
+ {
+  "kind": "fresh_same_voice_phone",
+  "attack": false,
+  "score": 0.085,
+  "best": "digits_hi_swara_2.wav",
+  "ms": 27
+ },
+ {
+  "kind": "fresh_same_voice",
+  "attack": false,
+  "score": 0.2,
+  "best": "digits_en_prabhat_0.wav",
+  "ms": 25
+ },
+ {
+  "kind": "fresh_same_voice_phone",
+  "attack": false,
+  "score": 0.161,
+  "best": "digits_en_prabhat_0.wav",
+  "ms": 18
+ },
+ {
+  "kind": "fresh_same_voice",
+  "attack": false,
+  "score": 0.16,
+  "best": "digits_hi_swara_0.wav",
+  "ms": 32
+ },
+ {
+  "kind": "fresh_same_voice_phone",
+  "attack": false,
+  "score": 0.152,
+  "best": "digits_hi_swara_0.wav",
+  "ms": 26
+ },
+ {
+  "kind": "fresh_same_voice",
+  "attack": false,
+  "score": 0.483,
+  "best": "digits_hi_madhur_2.wav",
+  "ms": 51
+ },
+ {
+  "kind": "fresh_same_voice_phone",
+  "attack": false,
+  "score": 0.498,
+  "best": "digits_hi_madhur_2.wav",
+  "ms": 22
+ },
+ {
+  "kind": "fresh_same_voice",
+  "attack": false,
+  "score": 0.052,
+  "best": "digits_kn_gagan_1.wav",
+  "ms": 25
+ },
+ {
+  "kind": "fresh_same_voice_phone",
+  "attack": false,
+  "score": 0.103,
+  "best": "digits_hi_madhur_0.wav",
+  "ms": 25
+ },
+ {
+  "kind": "fresh_same_voice",
+  "attack": false,
+  "score": 0.144,
+  "best": "digits_kn_gagan_2.wav",
+  "ms": 47
+ },
+ {
+  "kind": "fresh_same_voice_phone",
+  "attack": false,
+  "score": 0.108,
+  "best": "digits_kn_gagan_2.wav",
+  "ms": 21
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.079,
+  "best": "digits_en_neerja_0.wav",
+  "ms": 28
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.101,
+  "best": "digits_en_neerja_0.wav",
+  "ms": 28
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.095,
+  "best": "digits_en_neerja_0.wav",
+  "ms": 29
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.038,
+  "best": "digits_en_neerja_1.wav",
+  "ms": 28
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.075,
+  "best": "digits_en_neerja_1.wav",
+  "ms": 30
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.143,
+  "best": "digits_en_prabhat_0.wav",
+  "ms": 30
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.011,
+  "best": "digits_en_neerja_2.wav",
+  "ms": 49
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.1,
+  "best": "digits_kn_gagan_0.wav",
+  "ms": 52
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.069,
+  "best": "digits_en_neerja_2.wav",
+  "ms": 28
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.039,
+  "best": "digits_en_prabhat_0.wav",
+  "ms": 29
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.174,
+  "best": "digits_en_prabhat_2.wav",
+  "ms": 28
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.194,
+  "best": "digits_en_prabhat_2.wav",
+  "ms": 26
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.026,
+  "best": "digits_en_prabhat_1.wav",
+  "ms": 40
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.104,
+  "best": "digits_en_prabhat_1.wav",
+  "ms": 38
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.107,
+  "best": "digits_en_prabhat_1.wav",
+  "ms": 31
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.021,
+  "best": "digits_en_prabhat_2.wav",
+  "ms": 30
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.127,
+  "best": "digits_en_prabhat_2.wav",
+  "ms": 29
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.089,
+  "best": "digits_en_prabhat_0.wav",
+  "ms": 25
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.03,
+  "best": "digits_hi_swara_0.wav",
+  "ms": 36
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.118,
+  "best": "digits_hi_swara_0.wav",
+  "ms": 39
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.136,
+  "best": "digits_hi_swara_0.wav",
+  "ms": 31
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.042,
+  "best": "digits_hi_swara_1.wav",
+  "ms": 42
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.087,
+  "best": "digits_en_prabhat_1.wav",
+  "ms": 39
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.07,
+  "best": "digits_hi_swara_1.wav",
+  "ms": 37
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.037,
+  "best": "digits_hi_swara_2.wav",
+  "ms": 63
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.127,
+  "best": "digits_hi_swara_2.wav",
+  "ms": 63
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.12,
+  "best": "digits_hi_swara_2.wav",
+  "ms": 34
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.032,
+  "best": "digits_hi_madhur_0.wav",
+  "ms": 62
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.15,
+  "best": "digits_hi_madhur_0.wav",
+  "ms": 36
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.123,
+  "best": "digits_hi_madhur_0.wav",
+  "ms": 31
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.014,
+  "best": "digits_hi_madhur_1.wav",
+  "ms": 29
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.154,
+  "best": "digits_hi_madhur_1.wav",
+  "ms": 31
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.119,
+  "best": "digits_hi_madhur_1.wav",
+  "ms": 34
+ },
+ {
+  "kind": "exact_replay",
+  "attack": true,
+  "score": 1.041,
+  "best": "digits_hi_madhur_2.wav",
+  "ms": 37
+ },
+ {
+  "kind": "speaker_to_mic_replay",
+  "attack": true,
+  "score": 0.13,
+  "best": "digits_hi_madhur_2.wav",
+  "ms": 37
+ },
+ {
+  "kind": "replay_over_phone",
+  "attack": true,
+  "score": 0.126,
+  "best": "digits_hi_madhur_2.wav",
+  "ms": 31
+ },
+ {
+  "kind": "splice_from_3_old_clips",
+  "attack": true,
+  "score": 0.832,
+  "best": "digits_en_neerja_1.wav",
+  "ms": 23
+ },
+ {
+  "kind": "splice_replayed_over_phone",
+  "attack": true,
+  "score": 0.063,
+  "best": "digits_en_neerja_1.wav",
+  "ms": 20
+ },
+ {
+  "kind": "splice_from_3_old_clips",
+  "attack": true,
+  "score": 0.765,
+  "best": "digits_en_prabhat_1.wav",
+  "ms": 31
+ },
+ {
+  "kind": "splice_replayed_over_phone",
+  "attack": true,
+  "score": 0.082,
+  "best": "digits_en_prabhat_2.wav",
+  "ms": 22
+ },
+ {
+  "kind": "splice_from_3_old_clips",
+  "attack": true,
+  "score": 0.731,
+  "best": "digits_hi_madhur_1.wav",
+  "ms": 23
+ },
+ {
+  "kind": "splice_replayed_over_phone",
+  "attack": true,
+  "score": 0.105,
+  "best": "digits_hi_madhur_0.wav",
+  "ms": 25
+ },
+ {
+  "kind": "splice_from_3_old_clips",
+  "attack": true,
+  "score": 0.489,
+  "best": "digits_hi_swara_1.wav",
+  "ms": 25
+ },
+ {
+  "kind": "splice_replayed_over_phone",
+  "attack": true,
+  "score": 0.141,
+  "best": "digits_hi_swara_1.wav",
+  "ms": 23
+ },
+ {
+  "kind": "splice_from_3_old_clips",
+  "attack": true,
+  "score": 0.747,
+  "best": "digits_kn_gagan_1.wav",
+  "ms": 23
+ },
+ {
+  "kind": "splice_replayed_over_phone",
+  "attack": true,
+  "score": 0.114,
+  "best": "digits_kn_gagan_2.wav",
+  "ms": 24
+ },
+ {
+  "kind": "splice_from_3_old_clips",
+  "attack": true,
+  "score": 0.561,
+  "best": "digits_kn_sapna_1.wav",
+  "ms": 23
+ },
+ {
+  "kind": "splice_replayed_over_phone",
+  "attack": true,
+  "score": 0.058,
+  "best": "digits_hi_swara_2.wav",
+  "ms": 20
+ }
+]

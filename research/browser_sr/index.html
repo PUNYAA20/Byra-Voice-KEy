@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>sr probe</title>
+<script>
+const q = new URLSearchParams(location.search);
+const lang = q.get("lang") || "en-IN";
+const out = { lang, ua: navigator.userAgent, hasSR: !!(window.SpeechRecognition || window.webkitSpeechRecognition),
+  hasMR: !!window.MediaRecorder, mimes: ["audio/webm;codecs=opus","audio/webm","audio/mp4","audio/ogg;codecs=opus","audio/wav"]
+    .filter(m => window.MediaRecorder && MediaRecorder.isTypeSupported(m)), events: [], final: "" };
+function done() { fetch("/result", { method: "POST", body: JSON.stringify(out) }).finally(() => document.title = "done"); }
+(async () => {
+  try { await navigator.mediaDevices.getUserMedia({ audio: true }); out.events.push("mic ok"); }
+  catch (e) { out.events.push("mic err " + e.name); }
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) return done();
+  const r = new SR(); r.lang = lang; r.continuous = true; r.interimResults = false;
+  r.onresult = e => { for (let i = e.resultIndex; i < e.results.length; i++) if (e.results[i].isFinal) out.final += " " + e.results[i][0].transcript; };
+  r.onerror = e => out.events.push("error " + e.error);
+  r.onend = () => { out.events.push("end"); done(); };
+  r.onstart = () => out.events.push("start");
+  try { r.start(); } catch (e) { out.events.push("start threw " + e); return done(); }
+  setTimeout(() => { try { r.stop(); } catch (_) {} }, 14000);
+  setTimeout(done, 20000);
+})();
+</script>

@@ -1,0 +1,11 @@
+flask>=3.0
+requests>=2.31
+python-dotenv>=1.0
+numpy>=1.26
+soundfile>=0.12
+SpeechRecognition>=3.10
+websockets>=12.0
+# optional: decode uploaded WebM/M4A for the speech check (WAV from the app needs nothing extra)
+# av>=12
+# tests/e2e_edge.py only:
+# edge-tts>=6.1

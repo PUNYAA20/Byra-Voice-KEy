@@ -1,0 +1,290 @@
+{
+ "digits_en_neerja_0.wav": {
+  "lang": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "digits": [
+   5,
+   2,
+   6,
+   0,
+   1
+  ],
+  "seconds": 7.22
+ },
+ "digits_en_neerja_1.wav": {
+  "lang": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "digits": [
+   8,
+   1,
+   5,
+   9,
+   0
+  ],
+  "seconds": 7.42
+ },
+ "digits_en_neerja_2.wav": {
+  "lang": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "digits": [
+   8,
+   3,
+   0,
+   1,
+   6
+  ],
+  "seconds": 7.54
+ },
+ "digits_en_neerja_3.wav": {
+  "lang": "en",
+  "voice": "en-IN-NeerjaNeural",
+  "digits": [
+   6,
+   1,
+   3,
+   1,
+   8
+  ],
+  "seconds": 7.15
+ },
+ "digits_en_prabhat_0.wav": {
+  "lang": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "digits": [
+   6,
+   0,
+   9,
+   1,
+   3
+  ],
+  "seconds": 7.18
+ },
+ "digits_en_prabhat_1.wav": {
+  "lang": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "digits": [
+   9,
+   0,
+   9,
+   9,
+   6
+  ],
+  "seconds": 7.51
+ },
+ "digits_en_prabhat_2.wav": {
+  "lang": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "digits": [
+   0,
+   3,
+   0,
+   8,
+   2
+  ],
+  "seconds": 6.98
+ },
+ "digits_en_prabhat_3.wav": {
+  "lang": "en",
+  "voice": "en-IN-PrabhatNeural",
+  "digits": [
+   4,
+   6,
+   2,
+   8,
+   1
+  ],
+  "seconds": 6.79
+ },
+ "digits_hi_swara_0.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "digits": [
+   9,
+   4,
+   8,
+   2,
+   1
+  ],
+  "seconds": 7.85
+ },
+ "digits_hi_swara_1.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "digits": [
+   9,
+   9,
+   3,
+   5,
+   1
+  ],
+  "seconds": 8.18
+ },
+ "digits_hi_swara_2.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "digits": [
+   8,
+   1,
+   9,
+   0,
+   9
+  ],
+  "seconds": 7.73
+ },
+ "digits_hi_swara_3.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-SwaraNeural",
+  "digits": [
+   3,
+   7,
+   8,
+   6,
+   5
+  ],
+  "seconds": 8.3
+ },
+ "digits_hi_madhur_0.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "digits": [
+   7,
+   9,
+   7,
+   5,
+   4
+  ],
+  "seconds": 7.25
+ },
+ "digits_hi_madhur_1.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "digits": [
+   3,
+   2,
+   3,
+   1,
+   9
+  ],
+  "seconds": 7.03
+ },
+ "digits_hi_madhur_2.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "digits": [
+   4,
+   8,
+   7,
+   5,
+   7
+  ],
+  "seconds": 7.37
+ },
+ "digits_hi_madhur_3.wav": {
+  "lang": "hi",
+  "voice": "hi-IN-MadhurNeural",
+  "digits": [
+   4,
+   9,
+   1,
+   1,
+   8
+  ],
+  "seconds": 7.06
+ },
+ "digits_kn_sapna_0.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-SapnaNeural",
+  "digits": [
+   6,
+   2,
+   5,
+   2,
+   7
+  ],
+  "seconds": 6.74
+ },
+ "digits_kn_sapna_1.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-SapnaNeural",
+  "digits": [
+   6,
+   0,
+   1,
+   8,
+   9
+  ],
+  "seconds": 6.74
+ },
+ "digits_kn_sapna_2.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-SapnaNeural",
+  "digits": [
+   5,
+   5,
+   5,
+   9,
+   7
+  ],
+  "seconds": 7.13
+ },
+ "digits_kn_sapna_3.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-SapnaNeural",
+  "digits": [
+   9,
+   7,
+   1,
+   1,
+   4
+  ],
+  "seconds": 6.74
+ },
+ "digits_kn_gagan_0.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-GaganNeural",
+  "digits": [
+   7,
+   1,
+   0,
+   4,
+   9
+  ],
+  "seconds": 6.53
+ },
+ "digits_kn_gagan_1.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-GaganNeural",
+  "digits": [
+   7,
+   4,
+   6,
+   5,
+   0
+  ],
+  "seconds": 6.58
+ },
+ "digits_kn_gagan_2.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-GaganNeural",
+  "digits": [
+   7,
+   5,
+   2,
+   9,
+   1
+  ],
+  "seconds": 6.46
+ },
+ "digits_kn_gagan_3.wav": {
+  "lang": "kn",
+  "voice": "kn-IN-GaganNeural",
+  "digits": [
+   7,
+   0,
+   3,
+   4,
+   2
+  ],
+  "seconds": 6.29
+ }
+}
